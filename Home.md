@@ -13,3 +13,6 @@
 
 ## 4. Interest Component 
 [Interest Component 요구사항 바로가기](https://github.com/toy-study-2020/etoy/wiki/4.-Interest-Component)
+
+## 5. Interest Component (feat.React)
+[Interest Component (feat.React)](https://github.com/toy-study-2020/etoy/wiki/5.-Interest-Component-(feat.-React))
